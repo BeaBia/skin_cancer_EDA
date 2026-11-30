@@ -1,0 +1,19 @@
+Fonte: C:\Users\biaba\.cache\kagglehub\datasets\mahdavi1202\skin-cancer\versions\1\metadata.csv
+Linhas iniciais de imagens: 2298
+Lesões distintas na análise: 1891
+Linhas repetidas removidas por lesão: 407
+Pacientes distintos: 1373
+Características estudadas: 21
+
+LEITURA DOS RESULTADOS:
+- Cada teste compara uma classe com todas as outras (um-contra-resto).
+- p_valor e q_bh: evidência de associação; q_bh corrige múltiplos testes por diagnóstico.
+- efeito numérico: correlação rank-biserial com sinal; categórico: V de Cramér sem sinal.
+- NÃO compare diretamente magnitudes numéricas e categóricas como uma escala única.
+- NÃO é importância de Random Forest, explicação causal nem desempenho de previsão.
+- Associações podem refletir viés, origem da amostra e dependência entre lesões do mesmo paciente.
+- Lesões foram deduplicadas; pacientes com múltiplas lesões ainda geram dependência.
+- p e q são aproximações exploratórias, principalmente em MEL e células raras.
+- Variáveis ausentes não foram imputadas; testes usam somente valores observados.
+- biopsed foi excluída: pode refletir o processo de obtenção do diagnóstico.
+- ACK é pré-cancerosa; não é simplesmente benigna.

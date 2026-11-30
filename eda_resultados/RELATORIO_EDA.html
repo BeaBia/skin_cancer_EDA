@@ -1,0 +1,290 @@
+<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>EDA — PAD-UFES-20</title>
+<style>body{font-family:system-ui,Arial,sans-serif;max-width:1120px;margin:32px auto;padding:0 18px;color:#253246;background:#f7fafc}h1,h2{color:#15334b}section{background:white;padding:20px;border-radius:12px;margin:20px 0;box-shadow:0 1px 8px #0001}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:8px;border-bottom:1px solid #e5e7eb;text-align:left}th{background:#e9f4f6;position:sticky;top:0}.scroll{overflow:auto;max-height:480px}.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}img{width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px}.plot{padding:10px;background:#fff;border:1px solid #eee;border-radius:10px}a{color:#096f83}small{color:#64748b}</style></head><body>
+<h1>Análise exploratória — PAD-UFES-20</h1>
+<p><strong>2,298</strong> registros · <strong>26</strong> colunas · <strong>1373</strong> pacientes distintos</p>
+<p><small>Fonte: C:\Users\biaba\.cache\kagglehub\datasets\mahdavi1202\skin-cancer\versions\1\metadata.csv</small></p>
+<p>Esta análise descreve os registros do dataset; não representa avaliação médica ou resultado de IA. Nenhuma imputação foi aplicada.</p>
+<section><h2>Catálogo de colunas e valores ausentes</h2><div class='scroll'>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>coluna</th>
+      <th>tipo_pandas</th>
+      <th>preenchidos</th>
+      <th>ausentes</th>
+      <th>percentual_ausentes</th>
+      <th>valores_distintos</th>
+      <th>exemplos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>background_father</td>
+      <td>string</td>
+      <td>1385</td>
+      <td>913</td>
+      <td>39.73</td>
+      <td>12</td>
+      <td>POMERANIA, GERMANY, BRAZIL, NETHERLANDS</td>
+    </tr>
+    <tr>
+      <td>background_mother</td>
+      <td>string</td>
+      <td>1392</td>
+      <td>906</td>
+      <td>39.43</td>
+      <td>10</td>
+      <td>POMERANIA, ITALY, GERMANY, BRAZIL</td>
+    </tr>
+    <tr>
+      <td>pesticide</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>False, True</td>
+    </tr>
+    <tr>
+      <td>gender</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>FEMALE, MALE</td>
+    </tr>
+    <tr>
+      <td>drink</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>False, True</td>
+    </tr>
+    <tr>
+      <td>smoke</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>False, True</td>
+    </tr>
+    <tr>
+      <td>skin_cancer_history</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>True, False</td>
+    </tr>
+    <tr>
+      <td>has_sewage_system</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>True, False</td>
+    </tr>
+    <tr>
+      <td>has_piped_water</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>True, False</td>
+    </tr>
+    <tr>
+      <td>cancer_history</td>
+      <td>string</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>2</td>
+      <td>True, False</td>
+    </tr>
+    <tr>
+      <td>diameter_1</td>
+      <td>float64</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>42</td>
+      <td>6.0, 5.0, 15.0, 9.0</td>
+    </tr>
+    <tr>
+      <td>diameter_2</td>
+      <td>float64</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>38</td>
+      <td>5.0, 10.0, 7.0, 4.0</td>
+    </tr>
+    <tr>
+      <td>fitspatrick</td>
+      <td>float64</td>
+      <td>1494</td>
+      <td>804</td>
+      <td>34.99</td>
+      <td>6</td>
+      <td>3.0, 1.0, 2.0, 4.0</td>
+    </tr>
+    <tr>
+      <td>grew</td>
+      <td>string</td>
+      <td>1896</td>
+      <td>402</td>
+      <td>17.49</td>
+      <td>2</td>
+      <td>FALSE, TRUE</td>
+    </tr>
+    <tr>
+      <td>changed</td>
+      <td>string</td>
+      <td>1902</td>
+      <td>396</td>
+      <td>17.23</td>
+      <td>2</td>
+      <td>FALSE, TRUE</td>
+    </tr>
+    <tr>
+      <td>hurt</td>
+      <td>string</td>
+      <td>2288</td>
+      <td>10</td>
+      <td>0.44</td>
+      <td>2</td>
+      <td>FALSE, TRUE</td>
+    </tr>
+    <tr>
+      <td>bleed</td>
+      <td>string</td>
+      <td>2292</td>
+      <td>6</td>
+      <td>0.26</td>
+      <td>2</td>
+      <td>FALSE, TRUE</td>
+    </tr>
+    <tr>
+      <td>itch</td>
+      <td>string</td>
+      <td>2292</td>
+      <td>6</td>
+      <td>0.26</td>
+      <td>2</td>
+      <td>FALSE, TRUE</td>
+    </tr>
+    <tr>
+      <td>elevation</td>
+      <td>string</td>
+      <td>2296</td>
+      <td>2</td>
+      <td>0.09</td>
+      <td>2</td>
+      <td>FALSE, TRUE</td>
+    </tr>
+    <tr>
+      <td>age</td>
+      <td>int64</td>
+      <td>2298</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>84</td>
+      <td>8, 55, 77, 75</td>
+    </tr>
+    <tr>
+      <td>patient_id</td>
+      <td>string</td>
+      <td>2298</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>1373</td>
+      <td>PAT_1516, PAT_46, PAT_1545, PAT_1989</td>
+    </tr>
+    <tr>
+      <td>lesion_id</td>
+      <td>int64</td>
+      <td>2298</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>1641</td>
+      <td>1765, 881, 1867, 4061</td>
+    </tr>
+    <tr>
+      <td>diagnostic</td>
+      <td>string</td>
+      <td>2298</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>6</td>
+      <td>NEV, BCC, ACK, SEK</td>
+    </tr>
+    <tr>
+      <td>region</td>
+      <td>string</td>
+      <td>2298</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>14</td>
+      <td>ARM, NECK, FACE, HAND</td>
+    </tr>
+    <tr>
+      <td>img_id</td>
+      <td>string</td>
+      <td>2298</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2298</td>
+      <td>PAT_1516_1765_530.png, PAT_46_881_939.png, PAT_1545_1867_547.png, PAT_1989_4061_934.png</td>
+    </tr>
+    <tr>
+      <td>biopsed</td>
+      <td>bool</td>
+      <td>2298</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2</td>
+      <td>False, True</td>
+    </tr>
+  </tbody>
+</table>
+</div></section><section><h2>Gráficos</h2><div class='plots'>
+<div class='plot'><h3>01 diagnosticos</h3><img loading='lazy' src='graficos/01_diagnosticos.png' alt='01 diagnosticos'></div>
+<div class='plot'><h3>02 ausencias por coluna</h3><img loading='lazy' src='graficos/02_ausencias_por_coluna.png' alt='02 ausencias por coluna'></div>
+<div class='plot'><h3>03 ausencias por diagnostico</h3><img loading='lazy' src='graficos/03_ausencias_por_diagnostico.png' alt='03 ausencias por diagnostico'></div>
+<div class='plot'><h3>04 hist age</h3><img loading='lazy' src='graficos/04_hist_age.png' alt='04 hist age'></div>
+<div class='plot'><h3>04 hist diameter 1</h3><img loading='lazy' src='graficos/04_hist_diameter_1.png' alt='04 hist diameter 1'></div>
+<div class='plot'><h3>04 hist diameter 2</h3><img loading='lazy' src='graficos/04_hist_diameter_2.png' alt='04 hist diameter 2'></div>
+<div class='plot'><h3>05 box age por diagnostico</h3><img loading='lazy' src='graficos/05_box_age_por_diagnostico.png' alt='05 box age por diagnostico'></div>
+<div class='plot'><h3>05 box diameter 1 por diagnostico</h3><img loading='lazy' src='graficos/05_box_diameter_1_por_diagnostico.png' alt='05 box diameter 1 por diagnostico'></div>
+<div class='plot'><h3>05 box diameter 2 por diagnostico</h3><img loading='lazy' src='graficos/05_box_diameter_2_por_diagnostico.png' alt='05 box diameter 2 por diagnostico'></div>
+<div class='plot'><h3>06 cat background father</h3><img loading='lazy' src='graficos/06_cat_background_father.png' alt='06 cat background father'></div>
+<div class='plot'><h3>06 cat background mother</h3><img loading='lazy' src='graficos/06_cat_background_mother.png' alt='06 cat background mother'></div>
+<div class='plot'><h3>06 cat bleed</h3><img loading='lazy' src='graficos/06_cat_bleed.png' alt='06 cat bleed'></div>
+<div class='plot'><h3>06 cat cancer history</h3><img loading='lazy' src='graficos/06_cat_cancer_history.png' alt='06 cat cancer history'></div>
+<div class='plot'><h3>06 cat changed</h3><img loading='lazy' src='graficos/06_cat_changed.png' alt='06 cat changed'></div>
+<div class='plot'><h3>06 cat elevation</h3><img loading='lazy' src='graficos/06_cat_elevation.png' alt='06 cat elevation'></div>
+<div class='plot'><h3>06 cat fitspatrick</h3><img loading='lazy' src='graficos/06_cat_fitspatrick.png' alt='06 cat fitspatrick'></div>
+<div class='plot'><h3>06 cat gender</h3><img loading='lazy' src='graficos/06_cat_gender.png' alt='06 cat gender'></div>
+<div class='plot'><h3>06 cat grew</h3><img loading='lazy' src='graficos/06_cat_grew.png' alt='06 cat grew'></div>
+<div class='plot'><h3>06 cat hurt</h3><img loading='lazy' src='graficos/06_cat_hurt.png' alt='06 cat hurt'></div>
+<div class='plot'><h3>06 cat itch</h3><img loading='lazy' src='graficos/06_cat_itch.png' alt='06 cat itch'></div>
+<div class='plot'><h3>06 cat skin cancer history</h3><img loading='lazy' src='graficos/06_cat_skin_cancer_history.png' alt='06 cat skin cancer history'></div>
+<div class='plot'><h3>07 sexo por diagnostico</h3><img loading='lazy' src='graficos/07_sexo_por_diagnostico.png' alt='07 sexo por diagnostico'></div>
+<div class='plot'><h3>08 correlacao numericas</h3><img loading='lazy' src='graficos/08_correlacao_numericas.png' alt='08 correlacao numericas'></div>
+</div></section><section><h2>Relatórios CSV</h2><ul>
+<li><a href='01_resumo_colunas.csv'>01_resumo_colunas.csv</a></li>
+<li><a href='02_primeiras_20_linhas.csv'>02_primeiras_20_linhas.csv</a></li>
+<li><a href='03_estatisticas_descritivas.csv'>03_estatisticas_descritivas.csv</a></li>
+<li><a href='04_distribuicao_diagnosticos.csv'>04_distribuicao_diagnosticos.csv</a></li>
+<li><a href='05_ausencia_por_diagnostico.csv'>05_ausencia_por_diagnostico.csv</a></li>
+<li><a href='07_ausencias_ordenadas.csv'>07_ausencias_ordenadas.csv</a></li>
+</ul></section></body></html>

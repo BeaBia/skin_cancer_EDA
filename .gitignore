@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Dados e modelos
+data/
+*.pkl
+*.joblib
+
+# Cache
+.cache/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db

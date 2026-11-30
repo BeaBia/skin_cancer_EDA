@@ -1,0 +1,27 @@
+             coluna tipo_pandas  preenchidos  ausentes  percentual_ausentes  valores_distintos                                                                                exemplos
+  background_father      string         1385       913                39.73                 12                                                 POMERANIA, GERMANY, BRAZIL, NETHERLANDS
+  background_mother      string         1392       906                39.43                 10                                                       POMERANIA, ITALY, GERMANY, BRAZIL
+          pesticide      string         1494       804                34.99                  2                                                                             False, True
+             gender      string         1494       804                34.99                  2                                                                            FEMALE, MALE
+              drink      string         1494       804                34.99                  2                                                                             False, True
+              smoke      string         1494       804                34.99                  2                                                                             False, True
+skin_cancer_history      string         1494       804                34.99                  2                                                                             True, False
+  has_sewage_system      string         1494       804                34.99                  2                                                                             True, False
+    has_piped_water      string         1494       804                34.99                  2                                                                             True, False
+     cancer_history      string         1494       804                34.99                  2                                                                             True, False
+         diameter_1     float64         1494       804                34.99                 42                                                                     6.0, 5.0, 15.0, 9.0
+         diameter_2     float64         1494       804                34.99                 38                                                                     5.0, 10.0, 7.0, 4.0
+        fitspatrick     float64         1494       804                34.99                  6                                                                      3.0, 1.0, 2.0, 4.0
+               grew      string         1896       402                17.49                  2                                                                             FALSE, TRUE
+            changed      string         1902       396                17.23                  2                                                                             FALSE, TRUE
+               hurt      string         2288        10                 0.44                  2                                                                             FALSE, TRUE
+              bleed      string         2292         6                 0.26                  2                                                                             FALSE, TRUE
+               itch      string         2292         6                 0.26                  2                                                                             FALSE, TRUE
+          elevation      string         2296         2                 0.09                  2                                                                             FALSE, TRUE
+                age       int64         2298         0                 0.00                 84                                                                           8, 55, 77, 75
+         patient_id      string         2298         0                 0.00               1373                                                    PAT_1516, PAT_46, PAT_1545, PAT_1989
+          lesion_id       int64         2298         0                 0.00               1641                                                                   1765, 881, 1867, 4061
+         diagnostic      string         2298         0                 0.00                  6                                                                      NEV, BCC, ACK, SEK
+             region      string         2298         0                 0.00                 14                                                                   ARM, NECK, FACE, HAND
+             img_id      string         2298         0                 0.00               2298 PAT_1516_1765_530.png, PAT_46_881_939.png, PAT_1545_1867_547.png, PAT_1989_4061_934.png
+            biopsed        bool         2298         0                 0.00                  2                                                                             False, True

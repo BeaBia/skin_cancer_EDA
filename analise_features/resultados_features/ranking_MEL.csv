@@ -1,0 +1,22 @@
+﻿diagnostico,variavel,tipo,teste,p_valor,efeito,medida_efeito,n_classe,n_outras,ausencia_classe_pct,ausencia_outras_pct,resumo_classe,resumo_outras,observacao,q_bh,magnitude_efeito
+MEL,diameter_1,numerica,Mann-Whitney U,0.00027710930808520865,0.35442791873238066,rank-biserial (com sinal),36,1143,0.0,38.38,mediana=14; Q1=9.75; Q3=20,mediana=10; Q1=7; Q3=14,,0.0009698825782982302,0.35442791873238066
+MEL,changed,categorica,Qui-quadrado,1.3398581107665626e-37,0.32980151881891595,V de Cramer (sem sinal),27,1483,25.0,20.05,TRUE: 77.8%,FALSE: 92.5%,Baixa frequência esperada: qui-quadrado aproximado,2.8137020326097816e-36,0.32980151881891595
+MEL,diameter_2,numerica,Mann-Whitney U,0.0010508024999759035,0.3188976377952757,rank-biserial (com sinal),36,1143,0.0,38.38,mediana=10; Q1=7; Q3=14.2,mediana=7; Q1=5; Q3=10,,0.002451872499943775,0.3188976377952757
+MEL,background_father,categorica,Qui-quadrado,0.00010521392106516058,0.1844046049367737,V de Cramer (sem sinal),33,1062,8.33,42.75,POMERANIA: 39.4%,POMERANIA: 37.4%,Baixa frequência esperada: qui-quadrado aproximado,0.0004418984684736745,0.1844046049367737
+MEL,itch,categorica,Qui-quadrado,9.62571671416916e-10,0.1408562107309312,V de Cramer (sem sinal),36,1849,0.0,0.32,FALSE: 86.1%,TRUE: 63.7%,,1.0107002549877618e-08,0.1408562107309312
+MEL,region,categorica,Qui-quadrado,0.0007873159335924819,0.1364452102557696,V de Cramer (sem sinal),36,1855,0.0,0.0,BACK: 27.8%,FACE: 25.8%,Baixa frequência esperada: qui-quadrado aproximado,0.002066704325680265,0.1364452102557696
+MEL,grew,categorica,Qui-quadrado,2.217316264589944e-06,0.12203096241157019,V de Cramer (sem sinal),25,1479,30.56,20.27,TRUE: 92.0%,FALSE: 55.5%,,1.5521213852129607e-05,0.12203096241157019
+MEL,elevation,categorica,Qui-quadrado,1.9295722468012445e-05,0.09831177783647331,V de Cramer (sem sinal),35,1854,2.78,0.05,FALSE: 74.3%,TRUE: 61.3%,,0.00010130254295706534,0.09831177783647331
+MEL,bleed,categorica,Qui-quadrado,0.0006325826002591785,0.07870828950945574,V de Cramer (sem sinal),36,1849,0.0,0.32,FALSE: 100.0%,FALSE: 75.4%,,0.0018977478007775356,0.07870828950945574
+MEL,age,numerica,Mann-Whitney U,0.4244775742658966,-0.077613057801737,rank-biserial (com sinal),36,1855,0.0,0.0,mediana=58; Q1=52.2; Q3=68.5,mediana=62; Q1=51.5; Q3=72,,0.5243546505637546,0.077613057801737
+MEL,hurt,categorica,Qui-quadrado,0.00810242757912075,0.0610176305725717,V de Cramer (sem sinal),36,1847,0.0,0.43,FALSE: 100.0%,FALSE: 83.6%,,0.017015097916153576,0.0610176305725717
+MEL,skin_cancer_history,categorica,Qui-quadrado,0.05944229492852075,0.054895051301257734,V de Cramer (sem sinal),36,1143,0.0,38.38,False: 69.4%,False: 53.5%,,0.11348074486353962,0.054895051301257734
+MEL,background_mother,categorica,Qui-quadrado,0.9853924628348305,0.045880638834078405,V de Cramer (sem sinal),33,1068,8.33,42.43,POMERANIA: 36.4%,POMERANIA: 37.5%,Baixa frequência esperada: qui-quadrado aproximado,0.9853924628348304,0.045880638834078405
+MEL,has_piped_water,categorica,Qui-quadrado,0.11529694550855851,0.045864353583131796,V de Cramer (sem sinal),36,1143,0.0,38.38,False: 50.0%,True: 62.9%,,0.2017696546399774,0.045864353583131796
+MEL,has_sewage_system,categorica,Qui-quadrado,0.2087655289145499,0.036607243439042966,V de Cramer (sem sinal),36,1143,0.0,38.38,False: 52.8%,True: 57.7%,,0.337236623631196,0.036607243439042966
+MEL,drink,categorica,Qui-quadrado,0.2476019730979792,0.03367236823509581,V de Cramer (sem sinal),36,1143,0.0,38.38,False: 66.7%,False: 75.2%,,0.3714029596469688,0.03367236823509581
+MEL,smoke,categorica,Qui-quadrado,0.3997470683679354,0.024524087834025245,V de Cramer (sem sinal),36,1143,0.0,38.38,False: 91.7%,False: 86.9%,Baixa frequência esperada: qui-quadrado aproximado,0.5243546505637546,0.024524087834025245
+MEL,cancer_history,categorica,Qui-quadrado,0.4212811409665248,0.023421110451799846,V de Cramer (sem sinal),36,1143,0.0,38.38,True: 58.3%,True: 51.5%,,0.5243546505637546,0.023421110451799846
+MEL,pesticide,categorica,Qui-quadrado,0.525570915637311,0.018487039723141793,V de Cramer (sem sinal),36,1143,0.0,38.38,False: 55.6%,False: 60.8%,,0.6131660682435294,0.018487039723141793
+MEL,fitspatrick,numerica,Mann-Whitney U,0.8353916686285546,0.017935258092738326,rank-biserial (com sinal),36,1143,0.0,38.38,mediana=2; Q1=2; Q3=3,mediana=2; Q1=2; Q3=3,,0.8771612520599824,0.017935258092738326
+MEL,gender,categorica,Qui-quadrado,0.8100432942515385,0.007000413351443925,V de Cramer (sem sinal),36,1143,0.0,38.38,FEMALE: 52.8%,FEMALE: 50.7%,,0.8771612520599824,0.007000413351443925

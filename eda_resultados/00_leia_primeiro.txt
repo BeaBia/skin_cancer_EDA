@@ -1,0 +1,15 @@
+EDA PAD-UFES-20 — resumo da base carregada
+Arquivo: C:\Users\biaba\.cache\kagglehub\datasets\mahdavi1202\skin-cancer\versions\1\metadata.csv
+Total de LINHAS/REGISTROS: 2298
+Total de COLUNAS: 26
+patient_id distintos: 1373
+patient_id duplicados: 925
+lesion_id distintos: 1641
+lesion_id duplicados: 657
+img_id distintos: 2298
+img_id duplicados: 0
+
+ATENÇÃO: linhas podem representar imagens, não pacientes independentes.
+Valores UNK/UNKNOWN/NA e strings vazias foram reconhecidos como ausentes, apenas em memória.
+Nenhuma imputação ou treinamento foi realizado.
+A classe 'diagnostic' é o rótulo original; não foi criada categoria benigna/maligna.
